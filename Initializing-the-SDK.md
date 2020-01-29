@@ -1,5 +1,3 @@
-# Initializing Optimove Android SDK
-
 ## 1. Add Java 8
 Add the following to the app module's `build.gradle` file, under the `android` object.
 
