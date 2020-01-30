@@ -1,5 +1,3 @@
-# Optipush: Testing
-
 During the integration stage, you can test an Optipush push notification in two ways: our Postman collection, and your Optimove instance.
 For multiple tests during integration, we recommend you use the Postman collection, and once your integration is ready, you can then use the Optimove instance to create an Optipush push notification with the dynamic deep links.
 
