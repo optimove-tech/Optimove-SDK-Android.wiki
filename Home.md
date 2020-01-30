@@ -4,7 +4,7 @@ In this guide we will discuss the steps necessary to implement the Optimove Andr
 
 ### Basic Setup
 1. [Prerequisites](wiki/Prerequisites)
-2. [Initializing the SDK](https://github.com/optimove-tech/Mobile-SDK-Integration-Guide/blob/master/Android%20Integration%20Guide/2.%20Initializing%20the%20SDK.md)
+2. [Initializing the SDK](wiki/Initializing-the-sdk)
 3. [Managing environments - during integration only](https://github.com/optimove-tech/Mobile-SDK-Integration-Guide/blob/master/Android%20Integration%20Guide/3.%20Managing%20environments.md)
 4. [Tracking screen visits](https://github.com/optimove-tech/Mobile-SDK-Integration-Guide/blob/master/Android%20Integration%20Guide/4.%20Tracking%20screen%20visits.md)
 5. [Customer stitching prerequisite](https://github.com/optimove-tech/Mobile-SDK-Integration-Guide/blob/master/Android%20Integration%20Guide/5.%20Customer%20stitching%20prerequisite.md)
