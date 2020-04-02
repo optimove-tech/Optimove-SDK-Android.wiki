@@ -31,9 +31,3 @@ Send the follow details to Optimove Product Integration team in order to receive
 - **App's package(s)** - If you are using multiple apps for development/testing purposes, please provide a list of all package names being used for all environments
 
 >**Important Note**: Optimove Mobile integration starts when your Optimove instance is in production.
-
-## Optimove SDK Demo Application
-
-1. [Example Java App Demo](https://github.com/optimove-tech/Mobile-SDK-Integration-Guide/tree/master/Android%20Integration%20Guide/example-apps/app-with-firebase-sdk)
-2. [Example Kotlin App Demo](https://github.com/optimove-tech/Mobile-SDK-Integration-Guide/tree/master/Android%20Integration%20Guide/example-apps/kotlin-app)
-3. [Example Java App that uses the Firebase SDK Demo](https://github.com/optimove-tech/Mobile-SDK-Integration-Guide/tree/master/Android%20Integration%20Guide/example-apps/simple-app)
