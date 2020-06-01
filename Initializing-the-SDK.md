@@ -178,14 +178,14 @@ If your app uses [ProGuard](https://developer.android.com/studio/build/shrink-co
 -keep class * implements com.google.gson.TypeAdapterFactory
 -keep class * implements com.google.gson.JsonDeserializer
 ```
-> If you are using Airship please add these Proguard rules also:
+> If you're using _App Flavours_, please be sure that the fully qualified name of your `BuildConfig` file is set correctly on the first line above.
+
+If you are using Airship please add these Proguard rules also:
 ```
 -keep class com.urbanairship.UAirship { *; }
 -keep class com.urbanairship.channel.AirshipChannel { *; }
 -keep class com.urbanairship.AirshipConfigOptions { *; }
 ```
-
-> If you're using _App Flavours_, please be sure that the fully qualified name of your `BuildConfig` file is set correctly on the first line above.
 
 ## 9. Troubleshooting
 - **Issue**: The  `build.gradle`  file shows the following error:  _All com.android.support libraries must use the exact same version specification (mixing versions can lead to runtime crashes). Found versions 28.0.0, <X.X.X>._  
