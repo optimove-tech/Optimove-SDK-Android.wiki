@@ -175,6 +175,14 @@ If your app uses [ProGuard](https://developer.android.com/studio/build/shrink-co
 ```
 -keep class <YOUR_PACKAGE_NAME>.BuildConfig { *; }
 -keep class com.optimove.sdk.optimove_sdk.main.sdk_configs.** { <fields>; }
+-keep class * implements com.google.gson.TypeAdapterFactory
+-keep class * implements com.google.gson.JsonDeserializer
+```
+> If you are using Airship please add these Proguard rules also:
+```
+-keep class com.urbanairship.UAirship { *; }
+-keep class com.urbanairship.channel.AirshipChannel { *; }
+-keep class com.urbanairship.AirshipConfigOptions { *; }
 ```
 
 > If you're using _App Flavours_, please be sure that the fully qualified name of your `BuildConfig` file is set correctly on the first line above.
