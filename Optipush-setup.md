@@ -8,10 +8,9 @@ The Activity `android:launchMode="singleInstance"` ensures that if an _Optipush_
 
 ```xml
 <intent-filter>
-    <action android:name="android.intent.action.VIEW"/>
+    <action android:name="com.optimove.sdk.optimove_sdk.DEEPLINK"/>
 
     <category android:name="android.intent.category.DEFAULT"/>
-    <category android:name="android.intent.category.BROWSABLE"/>
             
     <!--The host must match the app's package-->
     <!--The pathPrefix must match the screen's name as defined on the Optimove site-->
