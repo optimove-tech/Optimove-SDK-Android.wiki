@@ -27,16 +27,22 @@ android.enableD8.desugaring = true
 ```
 
 ## 3. Add Optimove Repository to Your Project
-1. Add the Optimove Maven Repository to your project's root `build.gradle` file the `repositories` object of the `allProjects` object:
+1. Make sure that you have the jcenter() repository in your project level `build.gradle` file
     ```groovy
-    maven {
-      url  "https://mobiussolutionsltd.bintray.com/optimove-sdk"
+    buildscript {
+        repositories {
+            jcenter()
+            .
+            .
+        }
+        .
+        . 
     }
     ```
 
 2. In your app module's `build.gradle` file, update your dependency statement (under `dependencies` object) to:
     ```groovy
-    implementation 'com.optimove.sdk:optimove-sdk:2.+'
+    implementation 'com.optimove.sdk:optimove-sdk:3.+'
     ```
 
 >**Important Note**: 
