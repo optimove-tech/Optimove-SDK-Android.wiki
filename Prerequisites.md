@@ -7,9 +7,9 @@ The Optimove SDK Supports Android **API 19** (KitKat) and higher.
 ## Versioning
 >Optimove uses [semantic versioning](https://semver.org/), which means that each time you `Sync Now` your `build.gradle`, Optimove SDK will automatically get updated with any minor features, improvements and hotfixes.
 
-- Latest Optimove major version 2.+ 
+- Latest Optimove major version 3.+ 
 
-## Dependencies (latest v2.x)
+## Dependencies (latest v3.x)
 
 - com.google.firebase:firebase-messaging - 18.0.0
 - com.google.firebase:firebase-invites - 17.0.0
