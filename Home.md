@@ -1,6 +1,6 @@
 # Integration Guide
 
-In this guide we will discuss the steps necessary to implement the Optimove Android SDK for your native application. It will go through the following steps necessary to have the basic & advanced SDK ready to track events on your native applicataion. 
+In this guide we will discuss the steps necessary to implement the Optimove Android SDK for your native application.
 
 ### Basic Setup
 1. [Prerequisites](wiki/Prerequisites)
@@ -16,6 +16,7 @@ In this guide we will discuss the steps necessary to implement the Optimove Andr
 ### Optipush
 1. [Setup](wiki/Optipush-setup)
 2. [Testing](wiki/Optipush-testing)
+3. [Disable push campaigns](https://github.com/optimove-tech/Optimove-SDK-Android/wiki/Disable-push-campaigns)
 
 ### Executing campaigns using your Optimove instance
 Stay tuned for our how-to guides
