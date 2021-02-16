@@ -25,3 +25,7 @@
 [Testing](Optipush-Testing)
 
 [Disable push campaigns](Disable-push-campaigns)
+
+# Migration Guides
+
+[Migration from 3.x.x to 4.0.0](migration-3-4)
