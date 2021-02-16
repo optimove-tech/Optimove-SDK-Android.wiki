@@ -32,11 +32,9 @@ android.enableD8.desugaring = true
     buildscript {
         repositories {
             jcenter()
-            .
-            .
+            ...
         }
-        .
-        . 
+        ...
     }
     ```
 
@@ -71,12 +69,12 @@ If you are using staging and prod environments, you will receive 2 different con
 ```groovy
 buildTypes {
         release {
-          ...
+            ...
 	        buildConfigField "String", "OPTIMOVE_TENANT_TOKEN", '"<YOUR_OPTIMOVE_TENANT_TOKEN>"'
 	        buildConfigField "String", "OPTIMOVE_CONFIG_NAME", '"<YOUR_OPTIMOVE_CONFIG_NAME>"'
         }
         stg {
-          ...
+            ...
 	        buildConfigField "String", "OPTIMOVE_TENANT_TOKEN", '"<YOUR_OPTIMOVE_TENANT_TOKEN>"'
 	        buildConfigField "String", "OPTIMOVE_CONFIG_NAME", '"<YOUR_OPTIMOVE_CONFIG_NAME>-stg"'
         }
