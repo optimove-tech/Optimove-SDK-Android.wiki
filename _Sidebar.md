@@ -22,10 +22,12 @@
 
 [Setup](Optipush-Setup)
 
+[Deeplinks](Optipush-Deeplinks)
+
 [Testing](Optipush-Testing)
 
 [Disable push campaigns](Disable-push-campaigns)
 
 # Migration Guides
 
-[Migration from 3.x.x to 4.0.0](migration-3-4)
+[Migration from 3.x.x to 4.0.0](Migration-guide-from-3.x.x-to-4.0.0)
