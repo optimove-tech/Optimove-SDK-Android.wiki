@@ -1,4 +1,3 @@
-## 3.0.0 -> 4.0.0 
 ### Basic migration
  - Fully migrated to AndroidX library - No backward compatibility to the support library. 
  - SDK init - your BuildConfig is no longer used to automatically initialize the SDK. Use the manual initialization in your Application extending class: 
