@@ -15,6 +15,7 @@ In this guide we will discuss the steps necessary to implement the Optimove Andr
 
 ### Optipush
 1. [Setup](wiki/Optipush-setup)
+2. [Deeplinks](wiki/Optipush-deeplinks)
 2. [Testing](wiki/Optipush-testing)
 3. [Disable push campaigns](https://github.com/optimove-tech/Optimove-SDK-Android/wiki/Disable-push-campaigns)
 
