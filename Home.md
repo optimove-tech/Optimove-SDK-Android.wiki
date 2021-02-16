@@ -10,7 +10,7 @@ In this guide we will discuss the steps necessary to implement the Optimove Andr
 5. [Tracking customers](wiki/Tracking-customers)
 
 ### Advanced Setup
-7. [Tracking custom events](wiki/Tracking-custom-events)
+6. [Tracking custom events](wiki/Tracking-custom-events)
 
 ### Optipush
 1. [Setup](wiki/Optipush-setup)
