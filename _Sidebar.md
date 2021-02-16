@@ -6,8 +6,6 @@
 
 [Initializing the SDK](Initializing-the-SDK)
 
-[Managing environments](Managing-environments)
-
 [Tracking screen visits](Tracking-screen-visits)
 
 [Customer stitching prerequisite](Customer-stitching-prerequisite)
