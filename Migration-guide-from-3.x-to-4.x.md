@@ -6,21 +6,21 @@
 Optimove.configure(this, new TenantInfo(BuildConfig.OPTIMOVE_TENANT_TOKEN, BuildConfig.OPTIMOVE_CONFIG_NAME));
 ```
 - Proguard - remove the rules related to Optimove from you Proguard file.
-- Optimove is now distributed to the jcenter, you can remove these lines:
+- Optimove is now distributed to the Maven Central, you can remove these lines:
 
 ```groovy
 maven {
 	url  "https://mobiussolutionsltd.bintray.com/optimove-sdk"
 }
 ```
-Make sure  that you have jcenter:
+Make sure  that you added mavenCentral:
 ```groovy
 buildscript {
 	repositories {
-	  jcenter()
-	  ...
+	  mavenCentral()
+	  //...
 	}
-  ...
+  //...
 }
 ```
 ### Optipush
