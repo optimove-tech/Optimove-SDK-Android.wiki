@@ -28,4 +28,4 @@
 
 # Migration Guides
 
-[Migration from 3.x.x to 4.0.0](Migration-guide-from-3.x.x-to-4.0.0)
+[Migration from 3.x to 4.x](Migration-guide-from-3.x-to-4.x)
