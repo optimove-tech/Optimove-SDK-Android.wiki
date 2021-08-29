@@ -29,3 +29,6 @@
 # Migration Guides
 
 [Migration from 3.x to 4.x](Migration-guide-from-3.x-to-4.x)
+
+[Migration from 2.x to 3.x](Migration-guide-from-2.x-to-3.x)
+
