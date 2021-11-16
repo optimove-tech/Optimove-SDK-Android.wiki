@@ -88,14 +88,17 @@ Optimove.configure(this, new TenantInfo(BuildConfig.OPTIMOVE_TENANT_TOKEN, Build
 ```
 
 ## 5. Automatic Backup
-Starting from Android SDK version `23`, Android offers the Auto Backup for Apps feature as a way to back up and restore the user's data in the app. This is used to prevent corrupted state where the user ID from previous installations won't leak into a new ones.
+Starting from Android SDK version `23`, Android offers the Auto Backup for Apps feature as a way to back up and restore the user's data in the app.
 
 The Optimove SDK depends on various local files being deleted once the app is uninstalled.
 For that reason if the hosting app also defines `android:fullBackupContent="@xml/app_backup_rules"` in the manifest.xml file, Android will raise a merge conflict.
 
 Follow these steps to resolve the conflict and maintain the data integrity of the Optimove SDK:
 
-- Add `tools:replace="android:fullBackupContent">` to the application tag
+- Add `tools:replace="android:fullBackupContent">` to the application tag.
 - Copy the content of the `optimove_backup_rules.xml` to your full-backup-content xml.
 
->For more information about Android Automatic Backup checkout [backup Developer's Guide](https://developer.android.com/guide/topics/data/autobackup.html) article
+>**Android 12**: 
+>If your app defines `android:dataExtractionRules="@xml/app_backup_rules"`, follow the same steps above.
+
+>For more information about Android Automatic Backup checkout [backup Developer's Guide](https://developer.android.com/guide/topics/data/autobackup.html) article.
