@@ -25,10 +25,29 @@ buildscript {
 ```
 ### Optipush
 - [Setup](https://firebase.google.com/docs/cloud-messaging/) Firebase Messaging Service for your project.
-- Optimove Project Integration team will request a service account file from you. This service account file should be connected to your FCM project and must include **a single IAM custom permission** - `cloudmessaging.messages.create` (you can read about custom roles [here](https://cloud.google.com/iam/docs/understanding-custom-roles), about this specific permission [here](https://firebase.google.com/docs/projects/iam/permissions#messaging)). Optimove will use this service account to execute campaigns.
-If you have multiple Firebase projects (for example, one Firebase project for production and one for staging), please provide for every project:
-	1. A service account
-	2. List of app namespaces 
+- Optimove Product Integration team will request a key to your service account. This service account should contain a custom role with just one permission - `cloudmessaging.messages.create` (you can read about custom roles [here](https://cloud.google.com/iam/docs/understanding-custom-roles), about this specific permission [here](https://firebase.google.com/docs/projects/iam/permissions#messaging))
+Optimove will use this service account to execute campaigns using your FCM.
+Follow these steps to generate this key:
+
+  1. Go to your Google Cloud Platform console
+  2. Navigate to IAM  & Admin
+  3. Navigate to Roles
+  4. Click on "Create Role" at the top
+  5. Fill the fields (As a name you can choose something like 'Optimove FCM')
+  6. Click on "Add Permissions"
+  7. Search for `cloudmessaging.messages.create` and choose it
+  8. Click create
+  9. Navigate to Service Accounts
+  10. Click on "Create Service Account" at the top
+  11. Select the custom role you created in 8
+  12. Click done
+  13. Click on the service account you generated
+  14. Generate a key to this service account
+
+  If you have multiple Firebase projects (for example, one Firebase project for production and one for staging), please provide for every project:
+  - A key to a service account
+  - List of app namespaces 
+
 -  **If you don't have your own** `FirebaseMessagingService`  extending service, register `OptipushMessagingService` inside your `AndroidManifest.xml`:
 ```xml
 <application
