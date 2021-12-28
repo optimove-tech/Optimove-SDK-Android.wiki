@@ -98,7 +98,8 @@ Follow these steps to resolve the conflict and maintain the data integrity of th
 - Add `tools:replace="android:fullBackupContent">` to the application tag.
 - Copy the content of the `optimove_backup_rules.xml` to your full-backup-content xml.
 
->**Android 12**: 
->If your app defines `android:dataExtractionRules="@xml/app_backup_rules"`, follow the same steps above.
+If your target version is 31 and higher and your app defines `android:dataExtractionRules="@xml/app_backup_rules"`, follow the same steps above.
+
+**If you consume SDK version higher or equal to 4.2.0 and your target version is lower than 31** add `tools:remove="android:dataExtractionRules"` to the application tag.
 
 >For more information about Android Automatic Backup checkout [backup Developer's Guide](https://developer.android.com/guide/topics/data/autobackup.html) article.
