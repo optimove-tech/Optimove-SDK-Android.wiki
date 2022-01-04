@@ -23,6 +23,7 @@ buildscript {
   //...
 }
 ```
+- **If you consume SDK version higher or equal to 4.2.0 and your target version is lower than 31** add `tools:remove="android:dataExtractionRules"` to the application tag of your manifest.
 ### Optipush
 - [Setup](https://firebase.google.com/docs/cloud-messaging/) Firebase Messaging Service for your project.
 - Optimove Product Integration team will request a key to your service account. This service account should contain a custom role with just one permission - `cloudmessaging.messages.create` (you can read about custom roles [here](https://cloud.google.com/iam/docs/understanding-custom-roles), about this specific permission [here](https://firebase.google.com/docs/projects/iam/permissions#messaging))
