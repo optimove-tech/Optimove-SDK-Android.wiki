@@ -12,15 +12,16 @@ In this guide we will discuss the steps necessary to implement the Optimove Andr
 ### Advanced Setup
 6. [Tracking custom events](wiki/Tracking-custom-events)
 
-### Optipush
-1. [Setup](wiki/Optipush-setup)
-2. [Deeplinks](wiki/Optipush-deeplinks)
-2. [Testing](wiki/Optipush-testing)
-3. [Disable push campaigns](https://github.com/optimove-tech/Optimove-SDK-Android/wiki/Disable-push-campaigns)
+### Mobile Messaging
+
+1. [Push Setup](wiki/wiki/push-setup)
+2. [In-App Setup](wiki/in-app-setup)
+3. [Deeplinks](wiki/deeplinks)
+4. [Deferred Deeplinks](wiki/deferred-deeplinks)
+5. [Testing](wiki/testing)
 
 ### Migrations
-1. [Migration from 3.x to 4.x](Migration-guide-from-3.x-to-4.x)
-2. [Migration from 2.x to 3.x](Migration-guide-from-2.x-to-3.x)
+1. [Migration from 4.x to 5.x](Migration-guide-from-4.x-to-5.x)
+2. [Migration from 3.x to 4.x](Migration-guide-from-3.x-to-4.x)
+3. [Migration from 2.x to 3.x](Migration-guide-from-2.x-to-3.x)
 
-### Executing campaigns using your Optimove instance
-Stay tuned for our how-to guides

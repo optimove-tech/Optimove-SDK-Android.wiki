@@ -16,17 +16,16 @@
 
 [Tracking custom events](Tracking-custom-events)
 
-# Optipush
+# Mobile Messaging
 
-[Setup](Optipush-Setup)
-
-[Deeplinks](Optipush-Deeplinks)
-
-[Testing](Optipush-Testing)
-
-[Disable push campaigns](Disable-push-campaigns)
+1. [Push Setup](wiki/wiki/push-setup)
+2. [In-App Setup](wiki/in-app-setup)
+3. [Deeplinks](wiki/deeplinks)
+4. [Deferred Deeplinks](wiki/deferred-deeplinks)
+5. [Testing](wiki/testing)
 
 # Migration Guides
+[Migration from 4.x to 5.x](Migration-guide-from-4.x-to-5.x)
 
 [Migration from 3.x to 4.x](Migration-guide-from-3.x-to-4.x)
 
