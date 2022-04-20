@@ -1,15 +1,24 @@
-## 1. Add Java 8
-Add the following to the app module's `build.gradle` file, under the `android` object.
+## Configure build.gradle
+
+1. Add the following to the app module's `build.gradle` file, under the `android` object.
 
 ```groovy
-compileOptions {
-    sourceCompatibility JavaVersion.VERSION_1_8
-    targetCompatibility JavaVersion.VERSION_1_8
-}
+    // Exclude duplicate files from the build
+    packagingOptions {
+        exclude 'META-INF/NOTICE'
+        exclude 'META-INF/ASL2.0'
+        exclude 'META-INF/LICENSE'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
 ```
 
-## 2. For Kotlin support only
-Kotlin is completely interoperable with Java Apps that are written in Kotlin can use the SDK. However, these apps should add the formentioned `compileOptions` in app module's `build.gradle` file and also the following object below:
+2. For Kotlin support only
+
+Kotlin is completely interoperable with Java and Apps that are written in Kotlin can use the SDK. However, these apps should add the following in addition to the compile options.
 
 ```groovy
 compileOptions {
@@ -26,7 +35,8 @@ If you get an error like `:app:transformClassesWithDesugarForDebug`, you may hav
 android.enableD8.desugaring = true
 ```
 
-## 3. Add Optimove Repository to Your Project
+## Add the Optimove repository to Your Project
+
 1. Make sure that you have the mavenCentral() repository in your project level `build.gradle` file
     ```groovy
     buildscript {
@@ -40,19 +50,15 @@ android.enableD8.desugaring = true
 
 2. In your app module's `build.gradle` file, update your dependency statement (under `dependencies` object) to:
     ```groovy
-    implementation 'com.optimove.sdk:optimove-sdk:4.+'
+    implementation 'com.optimove.sdk:optimove-sdk:5.+'
     ```
 
->**Important Note**: 
+>**Important Note**:
 >Optimove uses [semantic versioning](https://semver.org/), which means that each time you `Sync Now` your `build.gradle`, Optimove SDK will automatically get updated with any minor features, improvements and hotfixes.
 
+## Init Optimove in your Application extending class
 
-## 4. Init Optimove in you Application extending class
-
-You will receive from Optimove Product Integration team the following details to add to your SDK initialization:
-
-- **YOUR_OPTIMOVE_TENANT_TOKEN** – Your unique SDK token in order to identify you from other SDKs
-- **YOUR_OPTIMOVE_CONFIG_NAME** – The mobile config used to store your app events
+TODO! - SDK creds will be provided in the mobile UI.
 
 ```java
 public class YourApplication extends Application {
@@ -60,23 +66,27 @@ public class YourApplication extends Application {
   @Override
   public void onCreate() {
     super.onCreate();
-    Optimove.configure(this, new TenantInfo("<YOUR_OPTIMOVE_TENANT_TOKEN>", "<YOUR_OPTIMOVE_CONFIG_NAME>"));
+
+    Optimove.initialize(this, new OptimobileConfig.Builder(
+        <YOUR_OPTIMOVE_CREDENTIALS>,
+        <YOUR_MOBILE_CREDENTIALS>);
   }
 }
 ```
-If you are using staging and prod environments, you will receive 2 different config names. Consider using your BuildConfig file to declare them:
+
+If you are using staging and prod environments, you will receive 2 different sets of credentials. Consider using your BuildConfig file to declare them:
 
 ```groovy
 buildTypes {
         release {
             ...
-	        buildConfigField "String", "OPTIMOVE_TENANT_TOKEN", '"<YOUR_OPTIMOVE_TENANT_TOKEN>"'
-	        buildConfigField "String", "OPTIMOVE_CONFIG_NAME", '"<YOUR_OPTIMOVE_CONFIG_NAME>"'
+	        buildConfigField "String", "OPTIMOVE_CREDENTIALS", '"<YOUR_OPTIMOVE_CREDENTIALS>"'
+	        buildConfigField "String", "OPTIMOVE_MOBILE_CREDENTIALS", '"<YOUR_OPTIMOVE_MOBILE_CREDENTIALS>"'
         }
         stg {
             ...
-	        buildConfigField "String", "OPTIMOVE_TENANT_TOKEN", '"<YOUR_OPTIMOVE_TENANT_TOKEN>"'
-	        buildConfigField "String", "OPTIMOVE_CONFIG_NAME", '"<YOUR_OPTIMOVE_CONFIG_NAME>-stg"'
+	        buildConfigField "String", "OPTIMOVE_CREDENTIALS", '"<YOUR_OPTIMOVE_STAGING_CREDENTIALS>"'
+	        buildConfigField "String", "OPTIMOVE_MOBILE_CREDENTIALS", '"<YOUR_OPTIMOVE_MOBILE_STAGING_CREDENTIALS>"'
         }
     }
 ```
@@ -84,10 +94,12 @@ buildTypes {
 Then initialize Optimove using:
 
 ```java
-Optimove.configure(this, new TenantInfo(BuildConfig.OPTIMOVE_TENANT_TOKEN, BuildConfig.OPTIMOVE_CONFIG_NAME));
+ Optimove.initialize(this, new OptimobileConfig.Builder(
+    BuildConfig.OPTIMOVE_CREDENTIALS,
+    BuildConfig.OPTIMOVE_MOBILE_CREDENTIALS);
 ```
 
-## 5. Automatic Backup
+## Automatic Backup
 Starting from Android SDK version `23`, Android offers the Auto Backup for Apps feature as a way to back up and restore the user's data in the app.
 
 The Optimove SDK depends on various local files being deleted once the app is uninstalled.

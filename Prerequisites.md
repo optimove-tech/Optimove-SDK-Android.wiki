@@ -11,9 +11,7 @@ The Optimove SDK Supports Android **API 19** (KitKat) and higher.
 
 ## Dependencies (latest v5.x)
 
-- com.google.firebase:firebase-messaging - 21.x
-
-TODO
+- com.google.firebase:firebase-messaging
 
 ## Supported SDK Language
 

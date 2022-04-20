@@ -27,7 +27,7 @@ Optimove.getInstance().registerUser("<YOUR_CUSTOMERS_SDK_ID>", "<YOUR_CUSTOMERS_
 ## Encrypting SDK ID
 If you will be sending encrypted SDK ID, please follow the steps in [Reporting encrypted CustomerIDs](https://github.com/optimove-tech/Reporting-Encrypted-CustomerID)
 
-## Sending emails only to Identified Visitors (none customers)
+## Sending emails only to Identified Visitors (non customers)
 To send emails to users who are not customers, call the `setUserEmail` method accordingly:
 ```java
 Optimove.getInstance().setUserEmail("<MY_EMAIL>");
