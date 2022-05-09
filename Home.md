@@ -15,10 +15,11 @@ In this guide we will discuss the steps necessary to implement the Optimove Andr
 ### Mobile Messaging
 
 1. [Push Setup](push-setup)
-2. [In-App Setup](in-app-setup)
-3. [Deeplinks](deeplinks)
-4. [Deferred Deeplinks](deferred-deeplinks)
-5. [Testing](testing)
+2. [HCM for Huawei devices](push-huawei)
+3. [Push Advanced Features](push-advanced)
+4. [In-App Messaging](in-app)
+5. [Deferred Deep Linking](deferred-deep-linking)
+6. [Testing and Troubleshooting](testing-troubleshooting)
 
 ### Migrations
 1. [Migration from 4.x to 5.x](Migration-guide-from-4.x-to-5.x)

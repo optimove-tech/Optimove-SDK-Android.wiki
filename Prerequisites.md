@@ -1,6 +1,4 @@
-# Android Prerequisites
-
-# Minimum API Version
+## Minimum API Version
 
 The Optimove SDK Supports Android **API 19** (KitKat) and higher.
 
@@ -26,10 +24,6 @@ The Optimove SDK Supports Android **API 19** (KitKat) and higher.
 
 ## Prerequisites
 
-TODO: We dont need all of these details to start integration now, but they must be requested.
+In order to initialize the SDK you must provide credentials which can be retreived from your Mobile Marketing UI. To gain access to this, please make a request to the Optimove Product Integration team.
 
-Send the following details to Optimove Product Integration team in order to receive your Optimove Mobile SDK configuration details.
-
-- **App's package(s)** - If you are using multiple apps for development/testing purposes, please provide a list of all package names being used for all environments
-
->**Important Note**: Optimove Mobile integration starts when your Optimove instance is in production.
+>**Important Note**: Optimove Mobile integration can begin as soon as you have received access to the Mobile Marketing UI, however tracking custom events and Track and Trigger functions require configuration with the Optimove Product Integration team.

@@ -3,17 +3,10 @@
 1. Add the following to the app module's `build.gradle` file, under the `android` object.
 
 ```groovy
-    // Exclude duplicate files from the build
-    packagingOptions {
-        exclude 'META-INF/NOTICE'
-        exclude 'META-INF/ASL2.0'
-        exclude 'META-INF/LICENSE'
-    }
-
-    compileOptions {
-        sourceCompatibility JavaVersion.VERSION_1_8
-        targetCompatibility JavaVersion.VERSION_1_8
-    }
+compileOptions {
+    sourceCompatibility JavaVersion.VERSION_1_8
+    targetCompatibility JavaVersion.VERSION_1_8
+}
 ```
 
 2. For Kotlin support only
@@ -50,7 +43,7 @@ android.enableD8.desugaring = true
 
 2. In your app module's `build.gradle` file, update your dependency statement (under `dependencies` object) to:
     ```groovy
-    implementation 'com.optimove.sdk:optimove-sdk:5.+'
+    implementation 'com.optimove.android:optimove-android:5.+'
     ```
 
 >**Important Note**:
@@ -58,7 +51,12 @@ android.enableD8.desugaring = true
 
 ## Init Optimove in your Application extending class
 
-TODO! - SDK creds will be provided in the mobile UI.
+Depending on which features were enabled for your app you will be able to retreive the following credentials from your Mobile Marketing UI.
+
+- **YOUR_OPTIMOVE_CREDENTIALS** – Your unique SDK token in order to identify your Optimove tenant
+- **YOUR_OPTIMOVE_MOBILE_CREDENTIALS** – The mobile config used to identify your app bundle
+
+The SDK can be initialized with either credential depending on which features are to be used, or both. But at least one must be provided to initialize.
 
 ```java
 public class YourApplication extends Application {
@@ -67,9 +65,9 @@ public class YourApplication extends Application {
   public void onCreate() {
     super.onCreate();
 
-    Optimove.initialize(this, new OptimobileConfig.Builder(
-        <YOUR_OPTIMOVE_CREDENTIALS>,
-        <YOUR_MOBILE_CREDENTIALS>);
+    Optimove.initialize(this, new OptimoveConfig.Builder(
+        "<YOUR_OPTIMOVE_CREDENTIALS>","<YOUR_OPTIMOVE_MOBILE_CREDENTIALS>"
+    ).build());
   }
 }
 ```
@@ -80,13 +78,13 @@ If you are using staging and prod environments, you will receive 2 different set
 buildTypes {
         release {
             ...
-	        buildConfigField "String", "OPTIMOVE_CREDENTIALS", '"<YOUR_OPTIMOVE_CREDENTIALS>"'
-	        buildConfigField "String", "OPTIMOVE_MOBILE_CREDENTIALS", '"<YOUR_OPTIMOVE_MOBILE_CREDENTIALS>"'
+            buildConfigField "String", "OPTIMOVE_CREDENTIALS", '"<YOUR_OPTIMOVE_CREDENTIALS>"'
+            buildConfigField "String", "OPTIMOVE_MOBILE_CREDENTIALS", '"<YOUR_OPTIMOVE_MOBILE_CREDENTIALS>"'
         }
         stg {
             ...
-	        buildConfigField "String", "OPTIMOVE_CREDENTIALS", '"<YOUR_OPTIMOVE_STAGING_CREDENTIALS>"'
-	        buildConfigField "String", "OPTIMOVE_MOBILE_CREDENTIALS", '"<YOUR_OPTIMOVE_MOBILE_STAGING_CREDENTIALS>"'
+            buildConfigField "String", "OPTIMOVE_CREDENTIALS", '"<YOUR_OPTIMOVE_STAGING_CREDENTIALS>"'
+            buildConfigField "String", "OPTIMOVE_MOBILE_CREDENTIALS", '"<YOUR_OPTIMOVE_MOBILE_STAGING_CREDENTIALS>"'
         }
     }
 ```
@@ -94,9 +92,10 @@ buildTypes {
 Then initialize Optimove using:
 
 ```java
- Optimove.initialize(this, new OptimobileConfig.Builder(
-    BuildConfig.OPTIMOVE_CREDENTIALS,
-    BuildConfig.OPTIMOVE_MOBILE_CREDENTIALS);
+ Optimove.initialize(this, new OptimoveConfig.Builder(
+        BuildConfig.OPTIMOVE_CREDENTIALS,
+        BuildConfig.OPTIMOVE_MOBILE_CREDENTIALS
+    ).build());
 ```
 
 ## Automatic Backup

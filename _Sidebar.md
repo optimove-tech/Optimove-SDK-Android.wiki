@@ -18,11 +18,17 @@
 
 # Mobile Messaging
 
-1. [Push Setup](wiki/wiki/push-setup)
-2. [In-App Setup](wiki/in-app-setup)
-3. [Deeplinks](wiki/deeplinks)
-4. [Deferred Deeplinks](wiki/deferred-deeplinks)
-5. [Testing](wiki/testing)
+[Push Setup](push-setup)
+
+[HCM for Huawei devices](push-huawei)
+
+[Push Advanced Features](push-advanced)
+
+[In-App Messaging](in-app)
+
+[Deferred Deep Linking](deferred-deep-linking)
+
+[Testing and Troubleshooting](testing-troubleshooting)
 
 # Migration Guides
 [Migration from 4.x to 5.x](Migration-guide-from-4.x-to-5.x)
