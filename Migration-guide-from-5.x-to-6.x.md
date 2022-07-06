@@ -1,0 +1,1 @@
+To migrate from 5.x to 6.x you need to increase your minSdkVersion to 21 (previously 19).
