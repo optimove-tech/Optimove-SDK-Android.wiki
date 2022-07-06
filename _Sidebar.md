@@ -31,6 +31,9 @@
 [Testing and Troubleshooting](testing-troubleshooting)
 
 # Migration Guides
+
+[Migration from 5.x to 6.x](Migration-guide-from-5.x-to-6.x)
+
 [Migration from 4.x to 5.x](Migration-guide-from-4.x-to-5.x)
 
 [Migration from 3.x to 4.x](Migration-guide-from-3.x-to-4.x)
