@@ -22,7 +22,8 @@ In this guide we will discuss the steps necessary to implement the Optimove Andr
 6. [Testing and Troubleshooting](testing-troubleshooting)
 
 ### Migrations
-1. [Migration from 4.x to 5.x](Migration-guide-from-4.x-to-5.x)
-2. [Migration from 3.x to 4.x](Migration-guide-from-3.x-to-4.x)
-3. [Migration from 2.x to 3.x](Migration-guide-from-2.x-to-3.x)
+1. [Migration from 5.x to 6.x](Migration-guide-from-5.x-to-6.x)
+2. [Migration from 4.x to 5.x](Migration-guide-from-4.x-to-5.x)
+3. [Migration from 3.x to 4.x](Migration-guide-from-3.x-to-4.x)
+4. [Migration from 2.x to 3.x](Migration-guide-from-2.x-to-3.x)
 
