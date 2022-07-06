@@ -68,7 +68,7 @@ apply plugin: 'com.android.application'
 
 dependencies {
     ...
-     implementation 'com.optimove.android:optimove-android:5.+'
+     implementation 'com.optimove.android:optimove-android:6.+'
     // Add library dependency to retrieve FCM push tokens
     implementation platform('com.google.firebase:firebase-bom:28.2.0')
     implementation 'com.google.firebase:firebase-messaging'
