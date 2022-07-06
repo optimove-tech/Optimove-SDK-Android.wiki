@@ -43,7 +43,7 @@ android.enableD8.desugaring = true
 
 2. In your app module's `build.gradle` file, update your dependency statement (under `dependencies` object) to:
     ```groovy
-    implementation 'com.optimove.android:optimove-android:5.+'
+    implementation 'com.optimove.android:optimove-android:6.+'
     ```
 
 >**Important Note**:
