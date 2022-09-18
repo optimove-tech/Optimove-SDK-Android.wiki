@@ -1,6 +1,6 @@
 ## Configuration & Setup (FCM)
 
-To integrate into your Android project, you have to complete the following steps:
+For implementing our mobile push channel, please ensure that the [Basic Setup](https://github.com/optimove-tech/Optimove-SDK-Android/wiki#basic-setup) steps have been completed to add the SDK to your app. Once completed, follow the instructions below to finish the required setup for mobile push for Android
 
 ## Set up a Firebase Project & enable FCM
 
