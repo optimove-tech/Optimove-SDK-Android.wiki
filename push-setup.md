@@ -68,7 +68,7 @@ apply plugin: 'com.android.application'
 
 dependencies {
     ...
-     implementation 'com.optimove.android:optimove-android:6.+'
+     implementation 'com.optimove.android:optimove-android:7.+'
     // Add library dependency to retrieve FCM push tokens
     implementation platform('com.google.firebase:firebase-bom:28.2.0')
     implementation 'com.google.firebase:firebase-messaging'
@@ -122,14 +122,14 @@ Now you can add the Optimove `FirebaseMessagingService` and `PushBroadcastReceiv
 </manifest>
 ```
 
-Finally opt-in the device for Push notifications:
+Whenever appropriate, opt-in the device for push notifications (Starting from Android 13, this method will open the notification permission request prompt):
 
 ```java
 Optimove.initialize(this, new OptimoveConfig.Builder(
     "<YOUR_OPTIMOVE_CREDENTIALS>","<YOUR_OPTIMOVE_MOBILE_CREDENTIALS>"
 ).build());
 
-Optimove.getInstance().pushRegister();
+Optimove.getInstance().pushRequestDeviceToken();
 ```
 
 > N.B. make sure to call after the SDK has been initialized

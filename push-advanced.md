@@ -199,10 +199,9 @@ public class MyAppFirebaseMessagingService extends com.google.firebase.messaging
 
     @Override
     public void onMessageReceived(RemoteMessage remoteMessage) {
-        // Handle message as you wish
-        // ...
-        // Hand over to Optimove if not of interest / came from the Optimove push service
-        com.optimove.android.optimobile.FirebaseMessageHandler.onMessageReceived(this, remoteMessage);
+        // Handle message as you wish or forward this message to Optimove
+        boolean wasHandledByOptimove = com.optimove.android.optimobile.FirebaseMessageHandler.onMessageReceived(this, remoteMessage);
+        // Handle the message in case false is returned
     }
 }
 ```
