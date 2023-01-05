@@ -23,7 +23,7 @@ import com.google.android.gms.location.LocationServices;
 import com.google.android.gms.tasks.Task;
 
 public class LocationTrackingInitializer {
-    private void startLocationTracking(Context context){
+    public void startLocationTracking(Context context){
         this.mFusedLocationClient = LocationServices.getFusedLocationProviderClient(context);
         this.mLocationRequest = this.createLocationRequest();
 
