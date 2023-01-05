@@ -22,7 +22,7 @@ You can send to Optimove beacon proximity updates and use these to trigger a cam
 The Optimove SDK provides a helper method to notify our services of proximity to a detected Eddystone beacon.
 
 ```java
-Optimove.getInstance().trackEddystoneBeaconProximity("namespace20character", "instance12ch", null);
+Optimove.getInstance().trackEddystoneBeaconProximity(hexNamespace, hexInstance, distanceMeters);
 ```
 
 Beacon monitoring on Android typically requires a device with BLE, and API level 18+. You can read more about detecting beacons in the [Android Nearby](https://developers.google.com/nearby/) reference.
