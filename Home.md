@@ -11,6 +11,7 @@ In this guide we will discuss the steps necessary to implement the Optimove Andr
 
 ### Advanced Setup
 1. [Tracking custom events](Tracking-custom-events)
+2. [Tracking location](Location-tracking)
 
 ### Mobile Messaging
 
