@@ -9,9 +9,33 @@ Once you have set up location updates from the OS, you can send them to Optimove
 Optimove.getInstance().sendLocationUpdate(location);
 ```
 
-#### Location tracking example
+## Beacon Detection
 
-There are many ways to achieve location tracking. The code samples below serve as an approximate example to get you started. They are not a working solution.
+You can send to Optimove beacon proximity updates and use these to trigger a campaign when an install is in proximity to a beacon.
+
+### Eddystone Beacon Detection
+
+The Optimove SDK provides a helper method to notify our services of proximity to a detected Eddystone beacon.
+
+```java
+Optimove.getInstance().trackEddystoneBeaconProximity(hexNamespace, hexInstance, distanceMeters);
+```
+
+Beacon monitoring on Android typically requires a device with BLE, and API level 18+. You can read more about detecting beacons in the [Android Nearby](https://developers.google.com/nearby/) reference.
+
+### iBeacon Detection
+
+You can also notify our services of proximity to a detected iBeacon as follows.
+
+```java
+Optimove.getInstance().trackIBeaconProximity(iBeaconUuid, iBeaconMajorId, iBeaconMinorId, iBeaconProximity);
+```
+
+## Samples
+
+### Location tracking
+
+There are many ways to achieve location tracking. The code samples below serve as an approximate example to get you started. They are _not_ a working solution.
 
 Set up location tracking initialiser.
 
@@ -97,26 +121,3 @@ public class LocationBroadcastReceiver extends BroadcastReceiver {
     }
 }
 ```
-
-## Beacon Detection
-
-You can send to Optimove beacon proximity updates and use these to trigger a campaign when an install is in proximity to a beacon.
-
-### Eddystone Beacon Detection
-
-The Optimove SDK provides a helper method to notify our services of proximity to a detected Eddystone beacon.
-
-```java
-Optimove.getInstance().trackEddystoneBeaconProximity(hexNamespace, hexInstance, distanceMeters);
-```
-
-Beacon monitoring on Android typically requires a device with BLE, and API level 18+. You can read more about detecting beacons in the [Android Nearby](https://developers.google.com/nearby/) reference.
-
-### iBeacon Detection
-
-You can also notify our services of proximity to a detected iBeacon as follows.
-
-```java
-Optimove.getInstance().trackIBeaconProximity(iBeaconUuid, iBeaconMajorId, iBeaconMinorId, iBeaconProximity);
-```
-
