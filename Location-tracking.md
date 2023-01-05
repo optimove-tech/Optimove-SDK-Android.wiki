@@ -15,7 +15,7 @@ Optimove.getInstance().sendLocationUpdate(location);
 
 ## Beacon Detection
 
-You can send to Optimove beacon proximity updates and use these to trigger automations such as sending a push notification when an install is in proximity to a beacon.
+You can send to Optimove beacon proximity updates and use these to trigger a campaign when an install is in proximity to a beacon.
 
 ### Eddystone Beacon Detection
 
