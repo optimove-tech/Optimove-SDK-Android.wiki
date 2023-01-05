@@ -29,7 +29,7 @@ Beacon monitoring on Android typically requires a device with BLE, and API level
 
 ### iBeacon Detection
 
-You can also manually notify our services of proximity to a detected iBeacon as follows.
+You can also notify our services of proximity to a detected iBeacon as follows.
 
 ```java
 Optimove.getInstance().trackIBeaconProximity(iBeaconUuid, iBeaconMajorId, iBeaconMinorId, iBeaconProximity);
