@@ -10,7 +10,8 @@ In this guide we will discuss the steps necessary to implement the Optimove Andr
 5. [Tracking customers](Tracking-customers)
 
 ### Advanced Setup
-6. [Tracking custom events](Tracking-custom-events)
+1. [Tracking custom events](Tracking-custom-events)
+2. [Tracking location](Tracking-location)
 
 ### Mobile Messaging
 
