@@ -10,7 +10,7 @@
 
 [Customer stitching prerequisite](Customer-stitching-prerequisite)
 
-[Tracking customers](Tracking-customers)
+[Location and Beacons](Tracking-customers)
 
 ## Advanced Setup
 
