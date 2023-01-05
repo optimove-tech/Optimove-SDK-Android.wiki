@@ -27,3 +27,11 @@ Optimove.getInstance().trackEddystoneBeaconProximity(hexNamespace, hexInstance, 
 
 Beacon monitoring on Android typically requires a device with BLE, and API level 18+. You can read more about detecting beacons in the [Android Nearby](https://developers.google.com/nearby/) reference.
 
+### iBeacon Detection
+
+You can also manually notify our services of proximity to a detected iBeacon as follows.
+
+```java
+Optimove.getInstance().trackIBeaconProximity(iBeaconUuid, iBeaconMajorId, iBeaconMinorId, iBeaconProximity);
+```
+
