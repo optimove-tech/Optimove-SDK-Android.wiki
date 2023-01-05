@@ -1,6 +1,6 @@
 ## Location Tracking
 
-You can send to Optimove location updates and use this to trigger events such as push notifications when an install enters a GeoFence.
+You can send to Optimove location updates and use this to trigger events such as push notifications when an install enters a geofence.
 
 Once you have set up location updates from the OS, you can send them to Optimove like so:
 
