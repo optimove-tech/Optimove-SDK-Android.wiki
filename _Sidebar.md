@@ -10,13 +10,13 @@
 
 [Customer stitching prerequisite](Customer-stitching-prerequisite)
 
-[Location and Beacons](Tracking-customers)
+[Tracking customers](Tracking-customers)
 
 ## Advanced Setup
 
 [Tracking custom events](Tracking-custom-events)
 
-[Tracking location](Location-and-Beacons)
+[Location and Beacons](Location-and-Beacons)
 
 # Mobile Messaging
 
