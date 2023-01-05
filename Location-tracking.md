@@ -35,7 +35,7 @@ Optimove.getInstance().trackIBeaconProximity(iBeaconUuid, iBeaconMajorId, iBeaco
 
 ### Location tracking
 
-There are many ways to achieve location tracking. The code samples below serve as an approximate example to get you started. They are _not_ a working solution.
+There are multiple ways to achieve location tracking. The code samples below serve as an approximate example to get you started. They are _not_ a working solution.
 
 Set up location tracking initialiser.
 
