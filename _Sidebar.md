@@ -16,7 +16,7 @@
 
 [Tracking custom events](Tracking-custom-events)
 
-[Tracking location](Location-tracking)
+[Tracking location](Location-and-Beacons)
 
 # Mobile Messaging
 
