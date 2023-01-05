@@ -16,8 +16,6 @@
 
 [Tracking custom events](Tracking-custom-events)
 
-[Tracking location](Location-tracking)
-
 # Mobile Messaging
 
 [Push Setup](push-setup)
