@@ -29,15 +29,15 @@ If you have multiple App projects (for example, one for production and one for s
 
 > Please note it is the Google Service Account private key JSON file that needs to be uploaded to your mobile UI, not the Google Services JSON file you include in your app project.
 
-## Configure Push in your Mobile Marketing UI
+## Configure Mobile Push Channel
 
-Access your Mobile Marketing UI and select your app, then select Messaging, Configuration.
+Access your Optimove dashboard and select 'Settings' then under the 'OptiMobile' section, select 'Mobile Push Config' 
 
-On the "Mobile Push" tab, click the cog icon in the row for Android and in the popup when prompted enter the credentials for FCM.
+Click the cog icon in the row for Android and in the popup when prompted enter the credentials for FCM.
 
 ## Integrate SDK components with your Android project
 
-After configuring the Mobile Marketing UI & FCM, simply follow the SDK integration steps below.
+After configuring the Mobile Push Channel & FCM, simply follow the SDK integration steps below.
 
 To begin, ensure you have [added the Firebase components](https://firebase.google.com/docs/android/setup) to your app as shown below.
 
