@@ -45,17 +45,11 @@ public void onWindowFocusChanged(boolean hasFocus) {
     Optimove.getInstance().seeInputFocus(hasFocus);
 }
 
-/*
- * If the main activity in AndroidManifest has android:launchMode="singleTop", add following lines as well.
- * It is advisable to have launch mode single top, as otherwise app link will create another copy of the
- * activity on top of the stack if activity is already running.
- */
-
-//@Override
-//protected void onNewIntent(Intent intent) {
-//    super.onNewIntent(intent);
-//    Optimove.getInstance().seeIntent(intent);
-//}
+@Override
+protected void onNewIntent(Intent intent) {
+    super.onNewIntent(intent);
+    Optimove.getInstance().seeIntent(intent);
+}
 ```
 
 Configure a deep link handler:
