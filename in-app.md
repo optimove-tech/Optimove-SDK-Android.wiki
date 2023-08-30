@@ -140,8 +140,8 @@ It is possible to temporarily pause & resume in-app message display. This can be
 
 There are two in-app display modes defined:
 
-- automatic: in-app messages are shown as soon as eligible
-- paused: in-app messages may be queued for display, but not shown to the user
+- `AUTOMATIC` (the default): in-app messages are shown as soon as eligible
+- `PAUSED`: in-app messages may be queued for display, but not shown to the user
 
 If display is paused, and then set to automatic, display is considered 'resumed' and any messages queued whilst the display was paused will be shown to the user as normal.
 
