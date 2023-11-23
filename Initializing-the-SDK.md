@@ -46,6 +46,8 @@ android.enableD8.desugaring = true
     implementation 'com.optimove.android:optimove-android:7.+'
     ```
 
+If after adding the dependency you get an error building, follow the steps below to [adjust Automatic Backup](#automatic-backup)
+
 >**Important Note**:
 >Optimove uses [semantic versioning](https://semver.org/), which means that each time you `Sync Now` your `build.gradle`, Optimove SDK will automatically get updated with any minor features, improvements and hotfixes.
 
