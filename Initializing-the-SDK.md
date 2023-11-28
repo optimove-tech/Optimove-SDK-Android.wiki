@@ -94,7 +94,7 @@ public class YourApplication extends Application {
   }
 }
 ```
-When SDK is initialised this way, events and deferred deep links are cached, in-app messages are not delivered. To finish the initialisation do 
+When SDK is initialised this way, events and deferred deep link clicks are cached, in-app messages are not delivered. To finish the initialisation do 
 
 ```java
 Optimove.setCredentials( "<YOUR_OPTIMOVE_CREDENTIALS>","<YOUR_OPTIMOVE_MOBILE_CREDENTIALS>");
