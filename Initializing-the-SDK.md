@@ -72,7 +72,7 @@ public class YourApplication extends Application {
     super.onCreate();
 
     Optimove.initialize(this, new OptimoveConfig.Builder(
-        "<YOUR_OPTIMOVE_CREDENTIALS>","<YOUR_OPTIMOVE_MOBILE_CREDENTIALS>"
+        "<YOUR_OPTIMOVE_CREDENTIALS>", "<YOUR_OPTIMOVE_MOBILE_CREDENTIALS>"
     ).build());
   }
 }
@@ -97,9 +97,9 @@ public class YourApplication extends Application {
 When SDK is initialised this way, events and deferred deep link clicks are cached, in-app messages are not delivered. To finish the initialisation do 
 
 ```java
-Optimove.setCredentials( "<YOUR_OPTIMOVE_CREDENTIALS>","<YOUR_OPTIMOVE_MOBILE_CREDENTIALS>");
+Optimove.setCredentials( "<YOUR_OPTIMOVE_CREDENTIALS>", "<YOUR_OPTIMOVE_MOBILE_CREDENTIALS>");
 ```
-After credentials are set all caches are flushed and the SDK starts behaving identical to standard initialisation.
+After credentials are set all caches are flushed and the SDK starts behaving identical to the Standard Initialisation.
 
 ### Environments
 
