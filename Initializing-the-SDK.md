@@ -58,7 +58,11 @@ Depending on which features were enabled for your app you will be able to retrei
 - **YOUR_OPTIMOVE_CREDENTIALS** – Your unique SDK token in order to identify your Optimove tenant
 - **YOUR_OPTIMOVE_MOBILE_CREDENTIALS** – The mobile config used to identify your app bundle
 
-The SDK can be initialized with either credential depending on which features are to be used, or both. But at least one must be provided to initialize.
+The SDK can be initialized with either credential depending on which features are to be used, or both. But at least one must be provided.
+
+### Standard initialisation
+ 
+If you know your credentials when application starts, your initialisation should look as follows:
 
 ```java
 public class YourApplication extends Application {
@@ -73,6 +77,31 @@ public class YourApplication extends Application {
   }
 }
 ```
+### Late initialisation
+
+In rare cases when you determine credentials dynamically, use the following:
+
+```java
+public class YourApplication extends Application {
+
+  @Override
+  public void onCreate() {
+    super.onCreate();
+
+	OptimoveConfig.FeatureSet desiredFeatures = new OptimoveConfig.FeatureSet().withOptimobile().withOptimove();  
+
+	Optimove.initialize(this, new OptimoveConfig.Builder(OptimoveConfig.Region.EU, desiredFeatures).build());
+  }
+}
+```
+When SDK is initialised this way, events and deferred deep links are cached, in-app messages are not delivered. To finish the initialisation do 
+
+```java
+Optimove.setCredentials( "<YOUR_OPTIMOVE_CREDENTIALS>","<YOUR_OPTIMOVE_MOBILE_CREDENTIALS>");
+```
+After credentials are set all caches are flushed and the SDK starts behaving identical to standard initialisation.
+
+### Environments
 
 If you are using staging and prod environments, you will receive 2 different sets of credentials. Consider using your BuildConfig file to declare them:
 
