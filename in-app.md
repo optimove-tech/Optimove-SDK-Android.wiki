@@ -55,7 +55,7 @@ To retrieve a list of messages from the user's inbox and present the first in th
 
 ```java
 List<InAppInboxItem> items = OptimoveInApp.getInstance().getInboxItems();
-if (items.size != 0) {
+if (items.size() != 0) {
     OptimoveInApp.InboxMessagePresentationResult result = OptimoveInApp.getInstance().presentInboxMessage(items.get(0));
 }
 ```
@@ -71,7 +71,7 @@ To mark a single or all inbox messages as read:
 //single
 List<InAppInboxItem> items = OptimoveInApp.getInstance().getInboxItems(context);
 
-if (items.size != 0) {
+if (items.size() != 0) {
     OptimoveInApp.getInstance().markAsRead(context, items.get(0));
 }
 
@@ -85,7 +85,7 @@ You can also delete an in-app message from inbox:
 
 ```java
 List<InAppInboxItem> items = OptimoveInApp.getInstance().getInboxItems(context);
-if (items.size != 0) {
+if (items.size() != 0) {
     OptimoveInApp.getInstance().deleteMessageFromInbox(context, items.get(0));
 }
 ```
@@ -134,7 +134,7 @@ Each inbox item may have an image associated with it. `getImageUrl` returns a UR
 ```java
 List<InAppInboxItem> items = OptimoveInApp.getInstance().getInboxItems(context);
 
-if (items.size != 0) 
+if (items.size() != 0) 
 {
     // Default width is 300px
     URL u = items.get(0).getImageUrl();
