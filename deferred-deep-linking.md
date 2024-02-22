@@ -1,8 +1,10 @@
 Deep linking allows users to reach app content by clicking a link. This can be achieved even if the app is not installed.
 
-## Setup in Mobile Marketing UI
+## Setup in Optimove
 
-Select your app, expand 'Deferred Deep Linking', then click 'Configuration' to start.
+Go to settings and select 'Configuration' under the 'Deferred Deep Linking' heading to start.
+
+Click 'Edit Configurations'
 
 Enter the subdomain (of the lnk.click domain) that you want to use for your Deferred Deep Links.
 
