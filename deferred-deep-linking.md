@@ -28,7 +28,7 @@ Add an intent filter to your main activity:
 </intent-filter>
 ```
 
-> Note that the subdomain you specify above should match the one you specified on the deep link configuration page on the Mobile Marketing UI.
+> Note that the subdomain you specify above should match the one you specified on the deep link configuration page on the Optimove UI.
 
 > Note that setting `android:autoVerify="true"` will verify ownership of the domain, so, instead of offering a list of apps to select from your app will open automatically. No further actions are needed to enable this.
 
