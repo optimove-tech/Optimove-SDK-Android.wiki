@@ -24,6 +24,6 @@ The Optimove SDK Supports Android **API 21** (Lollipop) and higher.
 
 ## Prerequisites
 
-In order to initialize the SDK you must provide credentials which can be retreived from your Mobile Marketing UI. To gain access to this, please make a request to the Optimove Product Integration team.
+In order to initialize the SDK you must provide credentials which can be retrieved from the Settings section of Optimove UI. To gain access to this, please make a request to the Optimove Product Integration team.
 
->**Important Note**: Optimove Mobile integration can begin as soon as you have received access to the Mobile Marketing UI, however tracking custom events and Track and Trigger functions require configuration with the Optimove Product Integration team.
+>**Important Note**: Optimove Mobile integration can begin as soon as you have received access to the Optimove UI, however tracking custom events and Track and Trigger functions require configuration with the Optimove Product Integration team.
