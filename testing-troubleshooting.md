@@ -14,6 +14,12 @@ If you do not receive the push notification, you can check the Error Log for any
 
 ## Troubleshooting
 
+#### Open metrics is not working
+
+One of possible causes is overriding PushBroadcastReceiver as mentioned [here](https://github.com/optimove-tech/Optimove-SDK-Android/wiki/push-advanced#customizing-push-behavior) or using your own FirebaseMessagingService as mentioned [here](https://github.com/optimove-tech/Optimove-SDK-Android/wiki/push-advanced#using-your-own-firebasemessagingservice-with-optimove). Please, make sure you are not overriding methods responsible for tracking conversion events. If you are, you need to track them manually. For more details check the relevant sections.
+
+#### Push registration is not working
+
 If you are using [ProGuard](https://www.guardsquare.com/proguard) to optimize your Java code and you are having issues with push registration, then you need to ensure that your `proguard.cfg` file includes the Optimove SDK and required components, something like:
 
 ```sh
