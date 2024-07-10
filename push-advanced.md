@@ -106,7 +106,7 @@ public class MyPushReceiver extends PushBroadcastReceiver {
 }
 ```
 
-If you want to handle the open/dismissal with the broadcast receiver, and decide to use your new, custom `Notification.Builder` (not advisable), be sure to set up the intents of the notification correctly. Refer to `PushBroadcastReceiver` source. This will ensure that the notification conversion is tracked in Optimove, that Optimove push action handler is fired and prevent possible Android 12 trampoline issues.
+If you want to handle the open/dismissal with the broadcast receiver, and decide to use your new, custom `Notification.Builder` (not advisable), be sure to set up the intents of the notification correctly. Refer to `PushBroadcastReceiver` source. This will ensure that the notification conversion (opens, dismissed, delivered) is tracked in Optimove, that Optimove push action handler is fired and prevent possible Android 12 trampoline issues.
 
 If you want to do something else, you can manually track push open conversion using `Optimove.getInstance().pushTrackOpen(int)` and track dismissed event using `Optimove.getInstance().pushTrackDismissed(int)`. Additionally, you would have to add deep link extras for in-app message deep links to keep working.
 
