@@ -14,7 +14,7 @@ If you do not receive the push notification, you can check the Error Log for any
 
 ## Troubleshooting
 
-#### No open metrics
+#### No push open metrics
 
 One of possible causes is overriding PushBroadcastReceiver as mentioned [here](https://github.com/optimove-tech/Optimove-SDK-Android/wiki/push-advanced#customizing-push-behavior) or using your own FirebaseMessagingService as mentioned [here](https://github.com/optimove-tech/Optimove-SDK-Android/wiki/push-advanced#using-your-own-firebasemessagingservice-with-optimove). Please, make sure you are not overriding methods responsible for tracking conversion events. If you are, you need to track them manually. For more details check the relevant sections.
 
