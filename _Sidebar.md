@@ -18,7 +18,7 @@
 
 [Location and Beacons](Location-and-Beacons)
 
-[Preference Center](Preference-Center
+[Preference Center](Preference-Center)
 
 # Mobile Messaging
 
