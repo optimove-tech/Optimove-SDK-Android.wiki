@@ -17,7 +17,7 @@ Optimove.initialize(this, new OptimoveConfig.Builder(
 
 To retrieve a list of preferences use the `getPreferencesAsync`.
 
-Example to to get and log a list of preferences
+Example for getting and logging a list of preferences
 ``` java
 OptimovePreferenceCenter.getInstance().getPreferencesAsync((OptimovePreferenceCenter.ResultType result, Preferences preferences) -> {
             switch (result) {
