@@ -1,65 +1,86 @@
 ## Enable Preference Center ##
 
-Preference center can be enabled by adding  `.enablePreferenceCenter()` to the `Optimove.initialize()`. This requires a base64 encoded string that can be found in your Optimove preference center settings screen.
+To enable the preference center functionality, follow these steps:
 
-Note: Optimove credentials will also be required for the preference center feature to work.
-
+1. Find the preference center credentials string in your Optimove preference center settings screen.
+2. Enable preference center like so:
 
 ``` java
 Optimove.initialize(this, new OptimoveConfig.Builder(
             "optimoveCreds",
             "optimobileCreds")
-            .enablePreferenceCenter("base64PreferenceCenterCreds")
+            .enablePreferenceCenter("preferenceCenterCredentials")
             .build());
 ```
+**Important:** You'll need to provide your Optimove credentials for the preference center feature to work.
 
-## Retrieving a list of preferences ##
+#### Delayed Initialization 
 
-To retrieve a list of preferences use the `getPreferencesAsync`.
 
-Example for getting and logging a list of preferences
+1. Add preference center to the list of desired features in the config builder. Note that `.optimove` needs to be included in the set of features for the preference center to work:
+
+```java
+OptimoveConfig.FeatureSet featureSet = new OptimoveConfig.FeatureSet().withOptimove();
+featureSet.withPreferenceCenter();
+
+Optimove.initialize(this, new OptimoveConfig.Builder(OptimoveConfig.Region.DEV, featureSet).build());
+```
+
+2. Retrieve the `preferenceCenterCredentials` string from your Optimove preference center settings screen.
+3. Pass this string along with your other credentials in the `Optimove.setCredentials()` method as shown below:
+
+```java
+Optimove.setCredentials(
+  optimoveCredentials: yourOptimoveCredentials,
+  optimobileCredentials: yourOptimobileCredentials,
+  preferenceCenterCredentials: yourPreferenceCenterCredentials
+)
+```
+
+## Get customer preferences
+
+To fetch a list of customer preferences, use the `getPreferencesAsync` method. Here’s an example implementation: 
 ``` java
 OptimovePreferenceCenter.getInstance().getPreferencesAsync((OptimovePreferenceCenter.ResultType result, Preferences preferences) -> {
             switch (result) {
                 case ERROR_USER_NOT_SET:
-                    Log.d(TAG, "customer not set!");
+                    ...
                     break;
                 case ERROR:
-                    Log.d(TAG, "Error! go check logs!");
+                    ...
                     break;
                 case SUCCESS: {
-
-                    Log.d(TAG, "configured channels: " + preferences.getConfiguredChannels().toString());
-                    List<Topic> topics = preferences.getCustomerPreferences();
-
-                    for (int i = 0; i < topics.size(); i++) {
-                        Topic topic = topics.get(i);
-                        Log.d(TAG, topic.getId() + " " + topic.getName() + " " + topic.getSubscribedChannels().toString());
-                    }
-
+                    ...
                     break;
                 }
                 default:
-                    Log.d(TAG, "unknown result type");
+                    ...
             }
         });
 ```
 
-## Set customer preferences ##
+#### Preference Properties
+**Configured Channels** (the channels configured for the brand group)
+```java
+preferences.getConfiguredChannels() // List<Channel> e.g. MOBILE_PUSH, SMS
+```
+**Customer Preferences**
+```java
+List<Topic> customerPreferences = preferences.getCustomerPreferences() // List of customer preferences
+customerPreferences[0].getId() // topic id
+customerPreferences[0].getName() // topic name
+customerPreferences[0].getDescription() // topic description
+customerPreferences[0].getSubscribedChannels() // List<Channel> channels the customer is subscribed to, e.g. MOBILE_PUSH, SMS
+```
 
-For updating customer preferences use `setCustomerPreferencesAsync`.
+## Set customer preferences
+For updating customer preferences use `setCustomerPreferencesAsync`: 
 
 Example for updating preferences after getting the list of current preferences
 ``` java
-List<OptimovePreferenceCenter.Channel> configuredChannels = preferences.getConfiguredChannels();
-                    List<Topic> topics = preferences.getCustomerPreferences();
-
-                    List<PreferenceUpdate> updates = new ArrayList<>();
-                    for (int i = 0; i < topics.size(); i++) {
-                        updates.add(new PreferenceUpdate(topics.get(i).getId(), configuredChannels.subList(0, 1)));
-                    }
-
-                    OptimovePreferenceCenter.getInstance().setCustomerPreferencesAsync((OptimovePreferenceCenter.ResultType setResult) -> {
-                        Log.d(TAG, result.toString());
-                    }, updates);
+OptimovePreferenceCenter
+    .getInstance()
+    .setCustomerPreferencesAsync((OptimovePreferenceCenter.ResultType setResult) -> {
+       ...
+    }, updates);
 ```
