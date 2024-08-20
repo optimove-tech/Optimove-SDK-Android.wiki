@@ -17,7 +17,7 @@ Optimove.initialize(this, new OptimoveConfig.Builder(
 #### Delayed Initialization 
 
 
-1. Add preference center to the list of desired features in the config builder. Note that `.optimove` needs to be included in the set of features for the preference center to work:
+1. Add preference center to the list of desired features in the config builder. Note that `withOptimove` needs to be included in the set of features for the preference center to work:
 
 ```java
 OptimoveConfig.FeatureSet featureSet = new OptimoveConfig.FeatureSet().withOptimove();
