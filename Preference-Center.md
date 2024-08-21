@@ -51,8 +51,6 @@ OptimovePreferenceCenter.getInstance().getPreferencesAsync((OptimovePreferenceCe
                     ...
                     break;
                 }
-                default:
-                    ...
             }
         });
 ```
