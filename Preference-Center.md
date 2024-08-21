@@ -62,7 +62,7 @@ preferences.getConfiguredChannels() // List<Channel> e.g. MOBILE_PUSH, SMS
 ```
 **Customer Preferences**
 ```java
-List<Topic> customerPreferences = preferences.getCustomerPreferences() // List of customer preferences
+List<Topic> customerPreferences = preferences.getCustomerPreferences()
 customerPreferences[0].getId() // topic id
 customerPreferences[0].getName() // topic name
 customerPreferences[0].getDescription() // topic description
