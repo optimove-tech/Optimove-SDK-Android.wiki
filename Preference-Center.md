@@ -43,8 +43,7 @@ To fetch a list of customer preferences, use the `getPreferencesAsync` method.
 OptimovePreferenceCenter.getInstance().getPreferencesAsync((OptimovePreferenceCenter.ResultType result, Preferences preferences) -> {
             switch (result) {
                 case ERROR_USER_NOT_SET:
-                    ...
-                    break;
+                case ERROR_CREDNTIALS_NOT_SET:
                 case ERROR:
                     ...
                     break;
