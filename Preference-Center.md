@@ -1,8 +1,6 @@
 ## Enable Preference Center ##
 
-To initialize Preference Center you need preference center credentials, also known as brand group SDK ID. You can find them in your Optimove dashboard Preference Center settings. 
-
-![image](https://github.com/user-attachments/assets/708773ff-f688-40b1-a9bd-959f16b5e746)
+To initialize Preference Center you need preference center credentials. You can find them in your Optimove dashboard Preference Center settings. 
 
 > Note, for both delayed and standard initialization, Optimove credentials are also required for the preference center to work.
 
