@@ -1,12 +1,12 @@
 ## Enable Preference Center ##
 
-To initialize Preference Center you need preference center credentials. You can find them in your Optimove dashboard Preference Center settings. 
+To initialize Preference Center you need Preference Center SDK Credentials. You can find them in your Optimove dashboard Preference Center settings. 
 
-> Note, for both delayed and standard initialization, Optimove credentials are also required for the preference center to work.
+> Note, for both delayed and standard initialization, Optimove credentials are also required for the Preference Center to work.
 
 #### Standard Initialization
 
-Enable preference center like so:
+Enable Preference Center like so:
 
 ``` java
 Optimove.initialize(this, new OptimoveConfig.Builder("optimoveCreds", "optimobileCreds")
@@ -18,7 +18,7 @@ Optimove.initialize(this, new OptimoveConfig.Builder("optimoveCreds", "optimobil
 
 Similar to [here](https://github.com/optimove-tech/Optimove-SDK-Android/wiki/Initializing-the-SDK#late-initialisation) you can finish feature initialization later, for example, when your dynamically loaded credentials become available.
 
-1. Add preference center to the list of desired features in the config builder. Note that Optimove needs to be included in the set of features for the preference center to work:
+1. Add Preference Center to the list of desired features in the config builder. Note that Optimove needs to be included in the set of features for the Preference Center to work:
 
 ```java
 OptimoveConfig.FeatureSet featureSet = new OptimoveConfig.FeatureSet().withOptimove().withPreferenceCenter();
