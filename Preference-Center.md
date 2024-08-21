@@ -1,5 +1,7 @@
 ## Enable Preference Center ##
 
+#### Standard Initialization
+
 To enable the preference center functionality, follow these steps:
 
 1. Find the preference center credentials string in your Optimove preference center settings screen.
@@ -17,11 +19,10 @@ Optimove.initialize(this, new OptimoveConfig.Builder(
 #### Delayed Initialization 
 
 
-1. Add preference center to the list of desired features in the config builder. Note that `withOptimove` needs to be included in the set of features for the preference center to work:
+1. Add preference center to the list of desired features in the config builder. Note that Optimove needs to be included in the set of features for the preference center to work:
 
 ```java
-OptimoveConfig.FeatureSet featureSet = new OptimoveConfig.FeatureSet().withOptimove();
-featureSet.withPreferenceCenter();
+OptimoveConfig.FeatureSet featureSet = new OptimoveConfig.FeatureSet().withOptimove().withPreferenceCenter();
 
 Optimove.initialize(this, new OptimoveConfig.Builder(OptimoveConfig.Region.DEV, featureSet).build());
 ```
