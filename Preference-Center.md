@@ -8,9 +8,7 @@ To enable the preference center functionality, follow these steps:
 2. Enable preference center like so:
 
 ``` java
-Optimove.initialize(this, new OptimoveConfig.Builder(
-            "optimoveCreds",
-            "optimobileCreds")
+Optimove.initialize(this, new OptimoveConfig.Builder("optimoveCreds", "optimobileCreds")
             .enablePreferenceCenter("preferenceCenterCredentials")
             .build());
 ```
