@@ -21,6 +21,7 @@ In this guide we will discuss the steps necessary to implement the Optimove Andr
 4. [In-App Messaging](in-app)
 5. [Deferred Deep Linking](deferred-deep-linking)
 6. [Testing and Troubleshooting](testing-troubleshooting)
+7. [Preference Center](preference-center)
 
 ### Migrations
 1. [Migration from 5.x to 6.x](Migration-guide-from-5.x-to-6.x)
