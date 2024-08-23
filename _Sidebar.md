@@ -18,6 +18,8 @@
 
 [Location and Beacons](Location-and-Beacons)
 
+[Preference Center](Preference-Center)
+
 # Mobile Messaging
 
 [Push Setup](push-setup)
@@ -31,8 +33,6 @@
 [Deferred Deep Linking](deferred-deep-linking)
 
 [Testing and Troubleshooting](testing-troubleshooting)
-
-[Preference Center](Preference-Center)
 
 # Migration Guides
 
