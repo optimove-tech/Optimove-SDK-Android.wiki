@@ -25,7 +25,7 @@ Follow these steps to generate this key:
 13. Click on the service account you generated
 14. Generate a key to this service account
 
-If you have multiple App projects (for example, one for production and one for staging), you must perform this step for each project.
+**If you have multiple App projects (for example, one for production and one for staging), you must perform this step for each project.**
 
 > Please note it is the Google Service Account private key JSON file that needs to be uploaded to your mobile UI, not the Google Services JSON file you include in your app project.
 
