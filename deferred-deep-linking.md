@@ -16,6 +16,24 @@ To use Deferred Deep Links with your Android app, toggle the switch next to Andr
 
 To integrate deep linking into your Android project, you have to complete the following steps.
 
+The SDK uses Google Play's Install Referrer API to retrieve deferred deep link information when the app is first installed. This allows deep links to work even when the user doesn't have the app installed yet.
+Add the Install Referrer dependency:
+Add the following to your app's build.gradle file:
+```
+dependencies {
+    implementation 'com.android.installreferrer:installreferrer:2.2'
+}
+```
+
+Add ProGuard rules:
+If you're using ProGuard or R8 for code obfuscation, add the following rules to your proguard-rules.pro file to ensure the Install Referrer API works correctly in release builds:
+```
+# Keep Install Referrer API classes for reflection checks
+-keepnames class com.android.installreferrer.api.InstallReferrerClient
+-keepnames class com.android.installreferrer.api.InstallReferrerStateListener
+-keepnames class com.android.installreferrer.api.ReferrerDetails
+```
+
 Add an intent filter to your main activity:
 
 ```xml
